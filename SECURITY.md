@@ -1,10 +1,10 @@
 # Security
 
-Freefall can see your screen and, in `--live` mode, control your mouse and keyboard. Treat it like any tool with those powers.
+ZEPHYR can see your screen and, in `--live` mode, control your mouse and keyboard. Treat it like any tool with those powers.
 
 ## Reporting a vulnerability
 
-Please report privately to the maintainers (open a private security advisory on the repository once it is public). Do not open a public issue for vulnerabilities. We aim to reply within 7 days.
+Please report privately using GitHub private vulnerability reporting. Do not open a public issue for vulnerabilities. We aim to reply within 7 days.
 
 ## What the project guarantees
 
