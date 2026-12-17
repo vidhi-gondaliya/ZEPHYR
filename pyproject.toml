@@ -3,13 +3,13 @@ requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "freefall"
+name = "zephyr-ai"
 version = "0.2.0"
-description = "Open-source, model-agnostic voice-and-screen computer-use agent for macOS, with an experimental Windows CLI"
+description = "ZEPHYR — a model-agnostic voice-and-screen desktop AI agent"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
-authors = [{ name = "Freefall contributors" }]
+authors = [{ name = "ZEPHYR contributors" }]
 classifiers = [
   "Operating System :: MacOS :: MacOS X",
   "Operating System :: Microsoft :: Windows",
